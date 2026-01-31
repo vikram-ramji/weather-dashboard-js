@@ -1,5 +1,5 @@
 const API_KEY = "586baaa295cf42c6a28112452252812";
-const BASE_URL = "http://api.weatherapi.com/v1/forecast.json";
+const BASE_URL = "https://api.weatherapi.com/v1/forecast.json";
 
 const main = document.querySelector("main");
 const input = document.querySelector("input");
